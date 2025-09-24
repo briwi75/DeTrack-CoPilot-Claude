@@ -1,12 +1,65 @@
-# Dependencies
-/vendor/bundle/
-Gemfile.lock
+# Ruby Gem specific files
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
 
-# Coverage reports
+# Documentation cache and generated files
+/.yardoc/
+/_yardoc/
+/doc/
+/rdoc/
+
+# Environment configuration
+.env
+.env.local
+.env.*.local
+
+# Bundler configuration and cache
+/.bundle/
+/vendor/bundle/
+/lib/bundler/man/
+
+# Note: For gems/libraries, include Gemfile.lock
+# For applications, you might want to exclude it
+
+# RubyMine and IntelliJ
+/.idea/
+*.iml
+*.ipr
+*.iws
+
+# TextMate
+*.tmproj
+*.tmproject
+tmtags
+
+# VS Code
+.vscode/
+
+# rbenv and rvm
+/.rbenv-vars
+/.rvmrc
+
+# SimpleCov generated coverage reports
 /coverage/
 
 # Logs
 *.log
+/log/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
 
 # OS generated files
 .DS_Store
@@ -16,3 +69,29 @@ Gemfile.lock
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Compiled files
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Packages
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Database files
+*.sqlite3
+*.db
+
+# Application specific
+bin/
+!bin/console
+!bin/setup
